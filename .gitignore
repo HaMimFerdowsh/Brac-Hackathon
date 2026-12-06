@@ -1,0 +1,21 @@
+node_modules
+dist
+.env
+.env.local
+.turbo
+.parcel-cache
+*.log
+*.tsbuildinfo
+
+# Python / ML - NOT allowed in Phase 1 but gitignore for later
+ml/artifacts/
+__pycache__/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+apps/web/dist
+apps/web/.vercel
